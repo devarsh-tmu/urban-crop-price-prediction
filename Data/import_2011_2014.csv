@@ -1,0 +1,1217 @@
+﻿Imports
+Period,Commodity,Province,Country,State,Value ($),Quantity,Unit of measure
+2014-12-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Texas,51380,7940,Weight in kilograms
+2014-06-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,59214,19134,Weight in kilograms
+2014-05-01,"0810.10 - Strawberries, fresh",Quebec,"United States",Delaware,2098,88,Weight in kilograms
+2014-02-01,"0810.10 - Strawberries, fresh",Quebec,"Mexico",N/A,99169,31065,Weight in kilograms
+2014-04-01,"0810.10 - Strawberries, fresh",Quebec,"Mexico",N/A,52303,20901,Weight in kilograms
+2014-03-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,11010,1383,Weight in kilograms
+2014-06-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,10111,710,Weight in kilograms
+2014-09-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,12926056,2617402,Weight in kilograms
+2014-01-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,6496577,1448945,Weight in kilograms
+2014-02-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,10872584,3230346,Weight in kilograms
+2014-06-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,68947,26990,Weight in kilograms
+2014-10-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,37473,9413,Weight in kilograms
+2014-03-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Idaho,718,490,Weight in kilograms
+2014-03-01,"0810.10 - Strawberries, fresh",Ontario,"United States",New York,42508,12862,Weight in kilograms
+2014-08-01,"0810.10 - Strawberries, fresh",Ontario,"United States",South Carolina,16724,5735,Weight in kilograms
+2014-06-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Texas,4262,1207,Weight in kilograms
+2014-10-01,"0810.10 - Strawberries, fresh",Ontario,"Argentina",N/A,538,65,Weight in kilograms
+2014-02-01,"0810.10 - Strawberries, fresh",Ontario,"Chile",N/A,2693,1361,Weight in kilograms
+2014-04-01,"0810.10 - Strawberries, fresh",Ontario,"Guatemala",N/A,1957,108,Weight in kilograms
+2014-06-01,"0810.10 - Strawberries, fresh",Ontario,"Honduras",N/A,5229,360,Weight in kilograms
+2014-10-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,486539,112620,Weight in kilograms
+2014-11-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,435298,75918,Weight in kilograms
+2014-12-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,634767,90361,Weight in kilograms
+2014-01-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",Florida,9966,2481,Weight in kilograms
+2014-09-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",Florida,3342,784,Weight in kilograms
+2014-01-01,"0810.10 - Strawberries, fresh",Manitoba,"Mexico",N/A,622252,140521,Weight in kilograms
+2014-01-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,227159,43201,Weight in kilograms
+2014-04-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,443673,142379,Weight in kilograms
+2014-06-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,556876,207850,Weight in kilograms
+2014-01-01,"0810.10 - Strawberries, fresh",Saskatchewan,"Mexico",N/A,389150,79700,Weight in kilograms
+2014-02-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,3913037,1004566,Weight in kilograms
+2014-03-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,6287447,2229832,Weight in kilograms
+2014-03-01,"0810.10 - Strawberries, fresh",Alberta,"Mexico",N/A,1282974,304241,Weight in kilograms
+2014-08-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Oregon,2138,123,Weight in kilograms
+2014-02-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,1974819,288118,Weight in kilograms
+2014-07-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,16492,4501,Weight in kilograms
+2014-01-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Massachusetts,586,87,Weight in kilograms
+2014-01-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,156874,32787,Weight in kilograms
+2014-04-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,251648,94600,Weight in kilograms
+2014-05-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,18302,1686,Weight in kilograms
+2014-03-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Arizona,568,459,Weight in kilograms
+2014-06-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,18708610,6364636,Weight in kilograms
+2014-12-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,3687373,475076,Weight in kilograms
+2014-05-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,179729,95220,Weight in kilograms
+2014-09-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,17665,3919,Weight in kilograms
+2014-11-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,494264,64279,Weight in kilograms
+2014-11-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Georgia,2363,377,Weight in kilograms
+2014-04-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Idaho,132,42,Weight in kilograms
+2014-02-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,33436,12175,Weight in kilograms
+2014-11-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,26772,4493,Weight in kilograms
+2014-05-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Pennsylvania,2870,1626,Weight in kilograms
+2014-05-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Texas,3036,975,Weight in kilograms
+2014-03-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Virginia,18,6,Weight in kilograms
+2014-02-01,"0810.10 - Strawberries, fresh",Ontario,"Dominican Republic",N/A,1436,344,Weight in kilograms
+2014-11-01,"0810.10 - Strawberries, fresh",Ontario,"Guatemala",N/A,2520,500,Weight in kilograms
+2014-11-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,2788487,405778,Weight in kilograms
+2014-05-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,1019966,397678,Weight in kilograms
+2014-03-01,"0810.10 - Strawberries, fresh",Manitoba,"Mexico",N/A,243778,72146,Weight in kilograms
+2014-11-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,119325,20250,Weight in kilograms
+2014-10-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",Florida,5585,1093,Weight in kilograms
+2014-02-01,"0810.10 - Strawberries, fresh",Saskatchewan,"Mexico",N/A,162209,39215,Weight in kilograms
+2014-05-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,7680204,2597699,Weight in kilograms
+2014-01-01,"0810.10 - Strawberries, fresh",Alberta,"Mexico",N/A,1404689,321610,Weight in kilograms
+2014-05-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,8519560,2430921,Weight in kilograms
+2014-08-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,4027912,1115013,Weight in kilograms
+2014-11-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,2832782,378171,Weight in kilograms
+2014-11-01,"0810.10 - Strawberries, fresh",British Columbia,"New Zealand",N/A,43926,3744,Weight in kilograms
+2014-01-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,13458,1941,Weight in kilograms
+2014-07-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Massachusetts,338,65,Weight in kilograms
+2014-01-01,"0810.10 - Strawberries, fresh",New Brunswick,"Mexico",N/A,203,14,Weight in kilograms
+2014-06-01,"0810.10 - Strawberries, fresh",Quebec,"United States",Delaware,3608,150,Weight in kilograms
+2014-01-01,"0810.10 - Strawberries, fresh",Quebec,"Mexico",N/A,132976,25585,Weight in kilograms
+2014-04-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,7047,482,Weight in kilograms
+2014-11-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,317,10,Weight in kilograms
+2014-05-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,26493276,8020422,Weight in kilograms
+2014-10-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,14108782,3063371,Weight in kilograms
+2014-08-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,43085,13786,Weight in kilograms
+2014-04-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,35633,15421,Weight in kilograms
+2014-03-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Oregon,266,100,Weight in kilograms
+2014-02-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Texas,15775,6671,Weight in kilograms
+2014-08-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Texas,24091,8034,Weight in kilograms
+2014-06-01,"0810.10 - Strawberries, fresh",Ontario,"New Zealand",N/A,752,54,Weight in kilograms
+2014-11-01,"0810.10 - Strawberries, fresh",Ontario,"Argentina",N/A,854,91,Weight in kilograms
+2014-04-01,"0810.10 - Strawberries, fresh",Ontario,"Chile",N/A,716,400,Weight in kilograms
+2014-08-01,"0810.10 - Strawberries, fresh",Ontario,"Peru",N/A,471,400,Weight in kilograms
+2014-11-01,"0810.10 - Strawberries, fresh",Ontario,"Peru",N/A,304,43,Weight in kilograms
+2014-01-01,"0810.10 - Strawberries, fresh",Ontario,"Guatemala",N/A,6689,256,Weight in kilograms
+2014-08-01,"0810.10 - Strawberries, fresh",Ontario,"Guatemala",N/A,3764,1568,Weight in kilograms
+2014-12-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,5906498,791139,Weight in kilograms
+2014-04-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,804668,336324,Weight in kilograms
+2014-03-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",Florida,551,218,Weight in kilograms
+2014-04-01,"0810.10 - Strawberries, fresh",Manitoba,"Mexico",N/A,35340,12431,Weight in kilograms
+2014-12-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,121978,13780,Weight in kilograms
+2014-03-01,"0810.10 - Strawberries, fresh",Saskatchewan,"Mexico",N/A,12383,2296,Weight in kilograms
+2014-09-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,4968354,1085202,Weight in kilograms
+2014-05-01,"0810.10 - Strawberries, fresh",Alberta,"Mexico",N/A,20066,3338,Weight in kilograms
+2014-06-01,"0810.10 - Strawberries, fresh",Alberta,"Mexico",N/A,24005,8991,Weight in kilograms
+2014-11-01,"0810.10 - Strawberries, fresh",Alberta,"Mexico",N/A,208631,37206,Weight in kilograms
+2014-01-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,3965168,704502,Weight in kilograms
+2014-10-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,4271217,766396,Weight in kilograms
+2014-09-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Utah,13,2,Weight in kilograms
+2014-06-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,437363,104737,Weight in kilograms
+2014-02-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Florida,1047248,299658,Weight in kilograms
+2014-07-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Maine,64,20,Weight in kilograms
+2014-02-01,"0810.10 - Strawberries, fresh",New Brunswick,"Mexico",N/A,298,91,Weight in kilograms
+2014-12-01,"0810.10 - Strawberries, fresh",New Brunswick,"Mexico",N/A,37990,4354,Weight in kilograms
+2014-08-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,11679,6271,Weight in kilograms
+2014-12-01,"0810.10 - Strawberries, fresh",Quebec,"United States",Florida,1472140,315062,Weight in kilograms
+2014-09-01,"0810.10 - Strawberries, fresh",Quebec,"Costa Rica",N/A,2,0,Weight in kilograms
+2014-10-01,"0810.10 - Strawberries, fresh",Quebec,"Mexico",N/A,6186,1832,Weight in kilograms
+2014-07-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,16085525,5121524,Weight in kilograms
+2014-08-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,11682885,3573501,Weight in kilograms
+2014-03-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,8867297,3190642,Weight in kilograms
+2014-06-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Georgia,3399,980,Weight in kilograms
+2014-11-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Hawaii,768,91,Weight in kilograms
+2014-09-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Idaho,956,380,Weight in kilograms
+2014-03-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Louisiana,1878,504,Weight in kilograms
+2014-07-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,26712,9155,Weight in kilograms
+2014-09-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,20279,3637,Weight in kilograms
+2014-09-01,"0810.10 - Strawberries, fresh",Ontario,"United States",New York,51742,9967,Weight in kilograms
+2014-07-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Pennsylvania,716,446,Weight in kilograms
+2014-08-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Puerto Rico,997,54,Weight in kilograms
+2014-01-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Texas,36600,6173,Weight in kilograms
+2014-07-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Texas,387,123,Weight in kilograms
+2014-02-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Washington,717,380,Weight in kilograms
+2014-01-01,"0810.10 - Strawberries, fresh",Ontario,"Argentina",N/A,1020,221,Weight in kilograms
+2014-01-01,"0810.10 - Strawberries, fresh",Ontario,"Chile",N/A,308,36,Weight in kilograms
+2014-07-01,"0810.10 - Strawberries, fresh",Ontario,"Chile",N/A,1915,118,Weight in kilograms
+2014-10-01,"0810.10 - Strawberries, fresh",Ontario,"Peru",N/A,2918,800,Weight in kilograms
+2014-02-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,471296,134755,Weight in kilograms
+2014-02-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",Florida,9007,2800,Weight in kilograms
+2014-11-01,"0810.10 - Strawberries, fresh",Manitoba,"Mexico",N/A,177818,29910,Weight in kilograms
+2014-03-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,495982,173266,Weight in kilograms
+2014-09-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,462713,96754,Weight in kilograms
+2014-12-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",Florida,3175,342,Weight in kilograms
+2014-04-01,"0810.10 - Strawberries, fresh",Saskatchewan,"Mexico",N/A,34321,13460,Weight in kilograms
+2014-04-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,6240538,2259583,Weight in kilograms
+2014-09-01,"0810.10 - Strawberries, fresh",Alberta,"Mexico",N/A,5588,762,Weight in kilograms
+2014-03-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,4780341,1474784,Weight in kilograms
+2014-05-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Washington,16116,1412,Weight in kilograms
+2014-03-01,"0810.10 - Strawberries, fresh",British Columbia,"Costa Rica",N/A,1389,94,Weight in kilograms
+2014-12-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,181396,23967,Weight in kilograms
+2014-04-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,97764,28283,Weight in kilograms
+2014-11-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,235142,39485,Weight in kilograms
+2014-03-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Florida,253447,102243,Weight in kilograms
+2014-05-01,"0810.10 - Strawberries, fresh",New Brunswick,"Mexico",N/A,5536,1188,Weight in kilograms
+2014-03-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,141988,55461,Weight in kilograms
+2014-05-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,235309,72638,Weight in kilograms
+2014-11-01,"0810.10 - Strawberries, fresh",Quebec,"United States",Florida,7006,831,Weight in kilograms
+2014-09-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,2470,108,Weight in kilograms
+2014-08-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Arizona,236,69,Weight in kilograms
+2014-02-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,3993301,982030,Weight in kilograms
+2014-12-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Indiana,736,69,Weight in kilograms
+2014-11-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Iowa,230,24,Weight in kilograms
+2014-01-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,14497,3518,Weight in kilograms
+2014-03-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,19678,23491,Weight in kilograms
+2014-02-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Pennsylvania,3647,874,Weight in kilograms
+2014-04-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Pennsylvania,1191,383,Weight in kilograms
+2014-04-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Texas,27188,8426,Weight in kilograms
+2014-11-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Texas,11242,1176,Weight in kilograms
+2014-02-01,"0810.10 - Strawberries, fresh",Ontario,"Ecuador",N/A,176,5,Weight in kilograms
+2014-12-01,"0810.10 - Strawberries, fresh",Ontario,"Peru",N/A,2636,784,Weight in kilograms
+2014-05-01,"0810.10 - Strawberries, fresh",Ontario,"Costa Rica",N/A,4936,2204,Weight in kilograms
+2014-02-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,6781638,1758544,Weight in kilograms
+2014-08-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,36146,19498,Weight in kilograms
+2014-03-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,693159,260953,Weight in kilograms
+2014-07-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,726912,276104,Weight in kilograms
+2014-12-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",Florida,16254,2660,Weight in kilograms
+2014-10-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,194911,38181,Weight in kilograms
+2014-12-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,2924339,362904,Weight in kilograms
+2014-04-01,"0810.10 - Strawberries, fresh",Alberta,"Mexico",N/A,168618,43112,Weight in kilograms
+2014-07-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,5620421,1720817,Weight in kilograms
+2014-04-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Oregon,14,6,Weight in kilograms
+2014-07-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,143889,34485,Weight in kilograms
+2014-10-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,563932,127088,Weight in kilograms
+2014-11-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Florida,50965,6270,Weight in kilograms
+2014-07-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,75317,26691,Weight in kilograms
+2014-12-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,108012,30460,Weight in kilograms
+2014-01-01,"0810.10 - Strawberries, fresh",Quebec,"United States",Florida,2589196,595739,Weight in kilograms
+2014-03-01,"0810.10 - Strawberries, fresh",Quebec,"United States",Florida,3110984,1045152,Weight in kilograms
+2014-09-01,"0810.10 - Strawberries, fresh",Quebec,"United States",Utah,22,2,Weight in kilograms
+2014-04-01,"0810.10 - Strawberries, fresh",Quebec,"Netherlands",N/A,182,59,Weight in kilograms
+2014-10-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,10026,3395,Weight in kilograms
+2014-12-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,1508,173,Weight in kilograms
+2014-06-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Arizona,1419,431,Weight in kilograms
+2014-11-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Arizona,317,10,Weight in kilograms
+2014-02-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Hawaii,214,84,Weight in kilograms
+2014-09-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Hawaii,526,91,Weight in kilograms
+2014-05-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Iowa,218,36,Weight in kilograms
+2014-09-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Iowa,717,208,Weight in kilograms
+2014-05-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Louisiana,2809,980,Weight in kilograms
+2014-07-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Maryland,44217,14941,Weight in kilograms
+2014-05-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,34533,11065,Weight in kilograms
+2014-12-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,82162,6059,Weight in kilograms
+2014-07-01,"0810.10 - Strawberries, fresh",Ontario,"United States",New York,22479,7163,Weight in kilograms
+2014-04-01,"0810.10 - Strawberries, fresh",Ontario,"Argentina",N/A,2479,392,Weight in kilograms
+2014-12-01,"0810.10 - Strawberries, fresh",Ontario,"Argentina",N/A,365,29,Weight in kilograms
+2014-03-01,"0810.10 - Strawberries, fresh",Ontario,"Chile",N/A,3885,1000,Weight in kilograms
+2014-12-01,"0810.10 - Strawberries, fresh",Ontario,"Chile",N/A,225,22,Weight in kilograms
+2014-11-01,"0810.10 - Strawberries, fresh",Ontario,"Costa Rica",N/A,4712,108,Weight in kilograms
+2014-01-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,5816785,1030459,Weight in kilograms
+2014-07-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,30157,8174,Weight in kilograms
+2014-06-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,816676,336342,Weight in kilograms
+2014-08-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,505063,171614,Weight in kilograms
+2014-10-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,653890,168278,Weight in kilograms
+2014-02-01,"0810.10 - Strawberries, fresh",Manitoba,"Mexico",N/A,536458,141202,Weight in kilograms
+2014-08-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,186171,61138,Weight in kilograms
+2014-05-01,"0810.10 - Strawberries, fresh",Saskatchewan,"Mexico",N/A,679,123,Weight in kilograms
+2014-11-01,"0810.10 - Strawberries, fresh",Saskatchewan,"Mexico",N/A,56780,7838,Weight in kilograms
+2014-07-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,5286635,1856751,Weight in kilograms
+2014-10-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,4627619,976767,Weight in kilograms
+2014-11-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,3165391,529036,Weight in kilograms
+2014-02-01,"0810.10 - Strawberries, fresh",Alberta,"Mexico",N/A,1572770,382402,Weight in kilograms
+2014-10-01,"0810.10 - Strawberries, fresh",Alberta,"Mexico",N/A,841,97,Weight in kilograms
+2014-02-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,3986257,975505,Weight in kilograms
+2014-12-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,3158493,347860,Weight in kilograms
+2014-01-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,711924,87824,Weight in kilograms
+2014-05-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,302132,155727,Weight in kilograms
+2014-03-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,44637,11723,Weight in kilograms
+2014-08-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,167519,34464,Weight in kilograms
+2014-12-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,83742,9374,Weight in kilograms
+2014-05-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Florida,16628,3526,Weight in kilograms
+2014-10-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Florida,188,27,Weight in kilograms
+2014-03-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Massachusetts,1378,272,Weight in kilograms
+2014-12-01,"0810.10 - Strawberries, fresh",Quebec,"Mexico",N/A,100429,14031,Weight in kilograms
+2014-01-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,7594,256,Weight in kilograms
+2014-07-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Arizona,7885,3431,Weight in kilograms
+2014-10-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Arizona,996,212,Weight in kilograms
+2014-11-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,6290711,1083134,Weight in kilograms
+2014-04-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,186353,69371,Weight in kilograms
+2014-12-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,7114983,1186677,Weight in kilograms
+2014-06-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,42373,15346,Weight in kilograms
+2014-06-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Pennsylvania,5660,2369,Weight in kilograms
+2014-05-01,"0810.10 - Strawberries, fresh",Ontario,"Chile",N/A,5538,347,Weight in kilograms
+2014-09-01,"0810.10 - Strawberries, fresh",Ontario,"Chile",N/A,4540,676,Weight in kilograms
+2014-07-01,"0810.10 - Strawberries, fresh",Ontario,"Ecuador",N/A,4904,1220,Weight in kilograms
+2014-07-01,"0810.10 - Strawberries, fresh",Ontario,"Costa Rica",N/A,928,392,Weight in kilograms
+2014-04-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,879203,257454,Weight in kilograms
+2014-06-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,112594,28395,Weight in kilograms
+2014-01-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,630212,170147,Weight in kilograms
+2014-09-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,628155,138596,Weight in kilograms
+2014-12-01,"0810.10 - Strawberries, fresh",Manitoba,"Mexico",N/A,721350,95999,Weight in kilograms
+2014-07-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,557257,189485,Weight in kilograms
+2014-12-01,"0810.10 - Strawberries, fresh",Saskatchewan,"Mexico",N/A,408014,49203,Weight in kilograms
+2014-01-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,4322814,888595,Weight in kilograms
+2014-06-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,5729744,2213085,Weight in kilograms
+2014-08-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,4275935,1340726,Weight in kilograms
+2014-12-01,"0810.10 - Strawberries, fresh",Alberta,"New Zealand",N/A,8639,892,Weight in kilograms
+2014-04-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,5393478,1626362,Weight in kilograms
+2014-02-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",New Mexico,5613,882,Weight in kilograms
+2014-04-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,2149593,1222127,Weight in kilograms
+2014-11-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,293,30,Weight in kilograms
+2014-02-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,14811,2971,Weight in kilograms
+2014-05-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,400153,97008,Weight in kilograms
+2014-09-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,251368,40799,Weight in kilograms
+2014-01-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Florida,512886,119507,Weight in kilograms
+2014-04-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Florida,129,24,Weight in kilograms
+2014-12-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Florida,451705,57100,Weight in kilograms
+2014-02-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,155979,53711,Weight in kilograms
+2014-09-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,1,0,Weight in kilograms
+2014-10-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,76156,23123,Weight in kilograms
+2014-02-01,"0810.10 - Strawberries, fresh",Quebec,"United States",Florida,3787261,1176268,Weight in kilograms
+2014-08-01,"0810.10 - Strawberries, fresh",Quebec,"United States",Florida,2,1,Weight in kilograms
+2014-10-01,"0810.10 - Strawberries, fresh",Quebec,"Costa Rica",N/A,17,3,Weight in kilograms
+2014-02-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,2392,162,Weight in kilograms
+2014-07-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,2031,505,Weight in kilograms
+2014-08-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,8262,1472,Weight in kilograms
+2014-01-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,6129166,1158023,Weight in kilograms
+2014-03-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,11317997,3703740,Weight in kilograms
+2014-04-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,23594443,7902324,Weight in kilograms
+2014-07-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,20656,3369,Weight in kilograms
+2014-05-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Idaho,959,255,Weight in kilograms
+2014-08-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,26479,10223,Weight in kilograms
+2014-10-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,37063,9142,Weight in kilograms
+2014-03-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Pennsylvania,7721,4432,Weight in kilograms
+2014-12-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Texas,28612,1116,Weight in kilograms
+2014-12-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Washington,879,101,Weight in kilograms
+2014-10-01,"0810.10 - Strawberries, fresh",Ontario,"Chile",N/A,3978,192,Weight in kilograms
+2014-05-01,"0810.10 - Strawberries, fresh",Ontario,"Peru",N/A,140,36,Weight in kilograms
+2014-03-01,"0810.10 - Strawberries, fresh",Ontario,"Costa Rica",N/A,5464,343,Weight in kilograms
+2014-03-01,"0810.10 - Strawberries, fresh",Ontario,"Guatemala",N/A,3830,1796,Weight in kilograms
+2014-05-01,"0810.10 - Strawberries, fresh",Ontario,"Guatemala",N/A,7659,509,Weight in kilograms
+2014-12-01,"0810.10 - Strawberries, fresh",Ontario,"Guatemala",N/A,1816,195,Weight in kilograms
+2014-03-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,2250887,582381,Weight in kilograms
+2014-05-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,125292,27379,Weight in kilograms
+2014-09-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,6108,1270,Weight in kilograms
+2014-02-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,213860,52608,Weight in kilograms
+2014-05-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,651345,205085,Weight in kilograms
+2014-11-01,"0810.10 - Strawberries, fresh",Alberta,"Taiwan",N/A,42,5,Weight in kilograms
+2014-12-01,"0810.10 - Strawberries, fresh",Alberta,"Mexico",N/A,1048249,135415,Weight in kilograms
+2014-03-01,"0810.10 - Strawberries, fresh",British Columbia,"Canada",N/A,5054,2342,Weight in kilograms
+2014-06-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,6003392,1871529,Weight in kilograms
+2014-09-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,4755256,864535,Weight in kilograms
+2014-03-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Florida,6294,593,Weight in kilograms
+2014-12-01,"0810.10 - Strawberries, fresh",British Columbia,"New Zealand",N/A,197191,19054,Weight in kilograms
+2014-03-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,2054916,491579,Weight in kilograms
+2014-06-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,364850,259285,Weight in kilograms
+2011-02-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,108686,32125,Weight in kilograms
+2011-04-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,140625,35495,Weight in kilograms
+2011-09-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,90868,28404,Weight in kilograms
+2012-11-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,61929,7508,Weight in kilograms
+2013-08-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,19809,4392,Weight in kilograms
+2011-11-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Florida,7461,757,Weight in kilograms
+2012-03-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Florida,412602,174830,Weight in kilograms
+2012-06-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Florida,398,91,Weight in kilograms
+2013-12-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Florida,637889,121533,Weight in kilograms
+2012-04-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Massachusetts,1709,483,Weight in kilograms
+2012-12-01,"0810.10 - Strawberries, fresh",New Brunswick,"Mexico",N/A,3739,653,Weight in kilograms
+2013-03-01,"0810.10 - Strawberries, fresh",New Brunswick,"Mexico",N/A,1317,272,Weight in kilograms
+2011-12-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,290644,89666,Weight in kilograms
+2012-03-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,487917,234696,Weight in kilograms
+2012-06-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,50736,13716,Weight in kilograms
+2012-09-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,50193,14113,Weight in kilograms
+2011-05-01,"0810.10 - Strawberries, fresh",Quebec,"United States",Florida,50045,10974,Weight in kilograms
+2011-11-01,"0810.10 - Strawberries, fresh",Quebec,"United States",Florida,56786,8686,Weight in kilograms
+2012-02-01,"0810.10 - Strawberries, fresh",Quebec,"United States",Florida,3599609,1675296,Weight in kilograms
+2012-02-01,"0810.10 - Strawberries, fresh",Quebec,"Israel",N/A,158,15,Weight in kilograms
+2011-05-01,"0810.10 - Strawberries, fresh",Quebec,"Zimbabwe",N/A,137,20,Weight in kilograms
+2012-03-01,"0810.10 - Strawberries, fresh",Quebec,"Thailand",N/A,5458,501,Weight in kilograms
+2012-02-01,"0810.10 - Strawberries, fresh",Quebec,"Colombia",N/A,10606,2243,Weight in kilograms
+2012-03-01,"0810.10 - Strawberries, fresh",Quebec,"Ecuador",N/A,3441,1415,Weight in kilograms
+2013-01-01,"0810.10 - Strawberries, fresh",Quebec,"Mexico",N/A,77066,28110,Weight in kilograms
+2011-07-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,7146,1509,Weight in kilograms
+2012-06-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,12080,3132,Weight in kilograms
+2013-07-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,6480,578,Weight in kilograms
+2013-12-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,21662,1405,Weight in kilograms
+2012-08-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Arizona,1050,182,Weight in kilograms
+2013-10-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Arizona,381,144,Weight in kilograms
+2011-04-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,18903155,7597983,Weight in kilograms
+2011-07-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,12515177,5979825,Weight in kilograms
+2013-05-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,24010791,9674017,Weight in kilograms
+2013-11-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,11962788,2583027,Weight in kilograms
+2011-12-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,6514976,1903803,Weight in kilograms
+2012-03-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,5151993,2306257,Weight in kilograms
+2012-10-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,29933,6444,Weight in kilograms
+2013-09-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,121647,41943,Weight in kilograms
+2013-10-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Illinois,30,2,Weight in kilograms
+2011-07-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,35148,15781,Weight in kilograms
+2013-07-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,56329,33603,Weight in kilograms
+2013-10-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,22987,11774,Weight in kilograms
+2013-10-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Missouri,1111,392,Weight in kilograms
+2013-06-01,"0810.10 - Strawberries, fresh",Ontario,"Costa Rica",N/A,1514,121,Weight in kilograms
+2011-08-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Ohio,5988,1923,Weight in kilograms
+2012-07-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Oregon,2804,2640,Weight in kilograms
+2011-08-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Texas,713,218,Weight in kilograms
+2011-12-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Texas,27111,6706,Weight in kilograms
+2012-03-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Texas,1824,976,Weight in kilograms
+2012-04-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Texas,70603,21358,Weight in kilograms
+2012-06-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Texas,18758,11090,Weight in kilograms
+2012-10-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Texas,21096,5004,Weight in kilograms
+2012-08-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Virginia,1175,490,Weight in kilograms
+2012-10-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Washington,318,11,Weight in kilograms
+2011-02-01,"0810.10 - Strawberries, fresh",Ontario,"Chile",N/A,2404,891,Weight in kilograms
+2012-07-01,"0810.10 - Strawberries, fresh",Ontario,"Peru",N/A,3286,1836,Weight in kilograms
+2013-08-01,"0810.10 - Strawberries, fresh",Ontario,"Peru",N/A,4803,296,Weight in kilograms
+2011-01-01,"0810.10 - Strawberries, fresh",Ontario,"Belize",N/A,1295,400,Weight in kilograms
+2011-05-01,"0810.10 - Strawberries, fresh",Ontario,"Costa Rica",N/A,5464,2971,Weight in kilograms
+2012-04-01,"0810.10 - Strawberries, fresh",Ontario,"Costa Rica",N/A,3864,970,Weight in kilograms
+2012-07-01,"0810.10 - Strawberries, fresh",Ontario,"Costa Rica",N/A,2849,2327,Weight in kilograms
+2012-10-01,"0810.10 - Strawberries, fresh",Ontario,"Costa Rica",N/A,858,490,Weight in kilograms
+2013-11-01,"0810.10 - Strawberries, fresh",Ontario,"Costa Rica",N/A,8047,496,Weight in kilograms
+2012-02-01,"0810.10 - Strawberries, fresh",Ontario,"Dominican Republic",N/A,1692,1376,Weight in kilograms
+2012-05-01,"0810.10 - Strawberries, fresh",Ontario,"Guatemala",N/A,6184,2210,Weight in kilograms
+2013-10-01,"0810.10 - Strawberries, fresh",Ontario,"Guatemala",N/A,2781,542,Weight in kilograms
+2013-11-01,"0810.10 - Strawberries, fresh",Ontario,"Guatemala",N/A,1809,148,Weight in kilograms
+2011-02-01,"0810.10 - Strawberries, fresh",Ontario,"Honduras",N/A,857,490,Weight in kilograms
+2011-08-01,"0810.10 - Strawberries, fresh",Ontario,"Honduras",N/A,636,392,Weight in kilograms
+2011-04-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,1433951,545446,Weight in kilograms
+2012-05-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,243363,84664,Weight in kilograms
+2012-01-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",Arizona,1807,392,Weight in kilograms
+2011-03-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,461006,200157,Weight in kilograms
+2011-06-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,657263,358306,Weight in kilograms
+2012-08-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,695792,303676,Weight in kilograms
+2013-12-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,380382,77065,Weight in kilograms
+2012-03-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",Florida,2048,776,Weight in kilograms
+2011-01-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",Texas,17970,3429,Weight in kilograms
+2011-03-01,"0810.10 - Strawberries, fresh",Manitoba,"Mexico",N/A,193150,89861,Weight in kilograms
+2012-04-01,"0810.10 - Strawberries, fresh",Manitoba,"Mexico",N/A,81996,29221,Weight in kilograms
+2013-03-01,"0810.10 - Strawberries, fresh",Manitoba,"Mexico",N/A,487422,164012,Weight in kilograms
+2011-07-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,444166,244426,Weight in kilograms
+2012-12-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,50420,8165,Weight in kilograms
+2013-08-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,599145,229741,Weight in kilograms
+2013-11-01,"0810.10 - Strawberries, fresh",Saskatchewan,"Mexico",N/A,65794,14867,Weight in kilograms
+2012-06-01,"0810.10 - Strawberries, fresh",Saskatchewan,"Mexico",N/A,1598,343,Weight in kilograms
+2013-05-01,"0810.10 - Strawberries, fresh",Saskatchewan,"Mexico",N/A,1891,555,Weight in kilograms
+2011-02-01,"0810.10 - Strawberries, fresh",Alberta,"United States",Arizona,78793,25927,Weight in kilograms
+2011-07-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,4902609,2640232,Weight in kilograms
+2013-07-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,5028364,2170139,Weight in kilograms
+2011-12-01,"0810.10 - Strawberries, fresh",Alberta,"Mexico",N/A,273809,69744,Weight in kilograms
+2012-08-01,"0810.10 - Strawberries, fresh",Alberta,"Mexico",N/A,2149,882,Weight in kilograms
+2011-06-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,5077699,2567061,Weight in kilograms
+2012-02-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,3391087,1123269,Weight in kilograms
+2012-07-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,4829579,2098390,Weight in kilograms
+2012-09-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,3559799,1345663,Weight in kilograms
+2011-05-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Oregon,4245,1110,Weight in kilograms
+2011-10-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Washington,4604,891,Weight in kilograms
+2012-01-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Washington,282028,7673,Weight in kilograms
+2012-04-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Washington,350719,12397,Weight in kilograms
+2012-09-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Washington,244684,8474,Weight in kilograms
+2013-03-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Washington,737624,18798,Weight in kilograms
+2013-07-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Washington,412025,13216,Weight in kilograms
+2011-11-01,"0810.10 - Strawberries, fresh",British Columbia,"New Zealand",N/A,37603,3428,Weight in kilograms
+2011-12-01,"0810.10 - Strawberries, fresh",British Columbia,"New Zealand",N/A,16750,1496,Weight in kilograms
+2011-04-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,902044,318807,Weight in kilograms
+2011-08-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,240785,66472,Weight in kilograms
+2012-03-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,701635,272886,Weight in kilograms
+2013-06-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,151337,25981,Weight in kilograms
+2011-07-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,42432,9123,Weight in kilograms
+2011-10-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,81704,20667,Weight in kilograms
+2012-03-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,226622,76486,Weight in kilograms
+2012-06-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,88256,25003,Weight in kilograms
+2013-03-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,99949,18063,Weight in kilograms
+2013-05-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,164378,43335,Weight in kilograms
+2013-06-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,68148,23847,Weight in kilograms
+2011-04-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Florida,46063,18482,Weight in kilograms
+2011-12-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Florida,435495,110409,Weight in kilograms
+2011-07-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Massachusetts,9899,2214,Weight in kilograms
+2011-08-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Massachusetts,11797,2700,Weight in kilograms
+2012-03-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Massachusetts,3218,784,Weight in kilograms
+2013-02-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Massachusetts,3887,1644,Weight in kilograms
+2013-08-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Massachusetts,770,126,Weight in kilograms
+2011-09-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Oregon,5782,630,Weight in kilograms
+2011-09-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,19227,9406,Weight in kilograms
+2013-10-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,211,36,Weight in kilograms
+2013-12-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,227732,49028,Weight in kilograms
+2012-05-01,"0810.10 - Strawberries, fresh",Quebec,"United States",Delaware,5207,525,Weight in kilograms
+2012-01-01,"0810.10 - Strawberries, fresh",Quebec,"United States",Florida,2940106,1218693,Weight in kilograms
+2012-03-01,"0810.10 - Strawberries, fresh",Quebec,"United States",Florida,2157597,1143643,Weight in kilograms
+2013-03-01,"0810.10 - Strawberries, fresh",Quebec,"United States",Florida,3634945,1415385,Weight in kilograms
+2012-03-01,"0810.10 - Strawberries, fresh",Quebec,"Spain",N/A,5260,640,Weight in kilograms
+2012-02-01,"0810.10 - Strawberries, fresh",Quebec,"Kenya",N/A,579,86,Weight in kilograms
+2012-02-01,"0810.10 - Strawberries, fresh",Quebec,"Thailand",N/A,8226,980,Weight in kilograms
+2012-04-01,"0810.10 - Strawberries, fresh",Quebec,"Brazil",N/A,11816,1728,Weight in kilograms
+2013-04-01,"0810.10 - Strawberries, fresh",Quebec,"Mexico",N/A,41,42,Weight in kilograms
+2013-12-01,"0810.10 - Strawberries, fresh",Quebec,"Mexico",N/A,66768,12095,Weight in kilograms
+2011-03-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,7975,910,Weight in kilograms
+2011-04-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,4819,431,Weight in kilograms
+2011-09-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,22357,3966,Weight in kilograms
+2011-10-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,8497,1290,Weight in kilograms
+2013-01-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,6652,657,Weight in kilograms
+2011-11-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Alabama,9527,2787,Weight in kilograms
+2011-03-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Arizona,6345,541,Weight in kilograms
+2011-05-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Arizona,10252,884,Weight in kilograms
+2011-11-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,7387050,2261450,Weight in kilograms
+2012-08-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,12554573,5278414,Weight in kilograms
+2012-12-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,1739118,379812,Weight in kilograms
+2013-01-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,1276579,465253,Weight in kilograms
+2011-11-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,306155,56161,Weight in kilograms
+2012-07-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,144910,48290,Weight in kilograms
+2013-05-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,722811,272952,Weight in kilograms
+2013-10-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,166966,71440,Weight in kilograms
+2012-05-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Georgia,1298,980,Weight in kilograms
+2011-06-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Hawaii,1674,727,Weight in kilograms
+2011-08-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Hawaii,664,191,Weight in kilograms
+2011-09-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Massachusetts,439,313,Weight in kilograms
+2013-04-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Massachusetts,25,19,Weight in kilograms
+2012-06-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,34481,19610,Weight in kilograms
+2013-08-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,20525,9877,Weight in kilograms
+2013-08-01,"0810.10 - Strawberries, fresh",Ontario,"United States",New York,21129,490,Weight in kilograms
+2011-06-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Ohio,28701,9310,Weight in kilograms
+2013-12-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Ohio,9321,1637,Weight in kilograms
+2012-02-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Pennsylvania,16645,7584,Weight in kilograms
+2011-07-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Texas,4432,2304,Weight in kilograms
+2012-05-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Texas,26254,8719,Weight in kilograms
+2012-09-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Texas,12916,3539,Weight in kilograms
+2013-08-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Texas,2463,666,Weight in kilograms
+2011-11-01,"0810.10 - Strawberries, fresh",Ontario,"Chile",N/A,1473,60,Weight in kilograms
+2012-03-01,"0810.10 - Strawberries, fresh",Ontario,"Chile",N/A,26614,2915,Weight in kilograms
+2013-01-01,"0810.10 - Strawberries, fresh",Ontario,"Chile",N/A,5378,3162,Weight in kilograms
+2013-04-01,"0810.10 - Strawberries, fresh",Ontario,"Chile",N/A,4022,2282,Weight in kilograms
+2013-05-01,"0810.10 - Strawberries, fresh",Ontario,"Colombia",N/A,1143,490,Weight in kilograms
+2012-01-01,"0810.10 - Strawberries, fresh",Ontario,"Grenada",N/A,348,102,Weight in kilograms
+2011-03-01,"0810.10 - Strawberries, fresh",Ontario,"Costa Rica",N/A,1796,714,Weight in kilograms
+2011-10-01,"0810.10 - Strawberries, fresh",Ontario,"Guatemala",N/A,4953,284,Weight in kilograms
+2013-04-01,"0810.10 - Strawberries, fresh",Ontario,"Guatemala",N/A,1098,490,Weight in kilograms
+2013-04-01,"0810.10 - Strawberries, fresh",Ontario,"Honduras",N/A,1761,3200,Weight in kilograms
+2011-09-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,35537,30902,Weight in kilograms
+2012-04-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,1647016,688390,Weight in kilograms
+2012-11-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,2427846,628841,Weight in kilograms
+2013-05-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,232460,66779,Weight in kilograms
+2013-10-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,251369,64689,Weight in kilograms
+2011-09-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",Arizona,2597,1470,Weight in kilograms
+2013-06-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",Arizona,5749,2449,Weight in kilograms
+2011-01-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,105375,25559,Weight in kilograms
+2011-12-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,219100,56442,Weight in kilograms
+2013-01-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,64283,27271,Weight in kilograms
+2013-02-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,160777,69234,Weight in kilograms
+2013-04-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,662874,344636,Weight in kilograms
+2013-11-01,"0810.10 - Strawberries, fresh",Manitoba,"Mexico",N/A,129209,28917,Weight in kilograms
+2011-03-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",Florida,8113,3375,Weight in kilograms
+2011-11-01,"0810.10 - Strawberries, fresh",Manitoba,"Mexico",N/A,150538,44985,Weight in kilograms
+2011-01-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,71803,12950,Weight in kilograms
+2011-10-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,80617,27164,Weight in kilograms
+2012-01-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,153820,49888,Weight in kilograms
+2012-05-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,935064,461629,Weight in kilograms
+2012-10-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,448820,173673,Weight in kilograms
+2013-02-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,111168,33717,Weight in kilograms
+2013-09-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,620965,159731,Weight in kilograms
+2011-02-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",Texas,14014,5715,Weight in kilograms
+2011-03-01,"0810.10 - Strawberries, fresh",Saskatchewan,"Mexico",N/A,61273,28105,Weight in kilograms
+2011-05-01,"0810.10 - Strawberries, fresh",Saskatchewan,"Mexico",N/A,5331,2550,Weight in kilograms
+2011-11-01,"0810.10 - Strawberries, fresh",Saskatchewan,"Mexico",N/A,4647,784,Weight in kilograms
+2011-03-01,"0810.10 - Strawberries, fresh",Alberta,"United States",Arizona,204833,102157,Weight in kilograms
+2012-12-01,"0810.10 - Strawberries, fresh",Alberta,"United States",Arizona,2865,767,Weight in kilograms
+2013-01-01,"0810.10 - Strawberries, fresh",Alberta,"United States",Arizona,9966,1372,Weight in kilograms
+2011-04-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,6419452,2908884,Weight in kilograms
+2011-09-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,4240306,1757819,Weight in kilograms
+2012-01-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,1888301,549959,Weight in kilograms
+2012-05-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,6718114,3096110,Weight in kilograms
+2012-06-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,4847323,2300630,Weight in kilograms
+2012-08-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,3818865,1740866,Weight in kilograms
+2013-02-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,1569199,498807,Weight in kilograms
+2013-04-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,5377746,2620776,Weight in kilograms
+2012-01-01,"0810.10 - Strawberries, fresh",Alberta,"United States",Texas,18893,6998,Weight in kilograms
+2011-04-01,"0810.10 - Strawberries, fresh",Alberta,"Mexico",N/A,690975,270842,Weight in kilograms
+2011-11-01,"0810.10 - Strawberries, fresh",Alberta,"Mexico",N/A,231025,68717,Weight in kilograms
+2012-01-01,"0810.10 - Strawberries, fresh",Alberta,"Mexico",N/A,979888,377567,Weight in kilograms
+2012-03-01,"0810.10 - Strawberries, fresh",Alberta,"Mexico",N/A,750453,274893,Weight in kilograms
+2013-06-01,"0810.10 - Strawberries, fresh",Alberta,"Mexico",N/A,9539,3425,Weight in kilograms
+2011-01-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,1506798,297923,Weight in kilograms
+2012-04-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,6097085,2320078,Weight in kilograms
+2013-01-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,1776017,536871,Weight in kilograms
+2013-10-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,2650277,734453,Weight in kilograms
+2013-12-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,2498876,379407,Weight in kilograms
+2011-08-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Washington,2482,708,Weight in kilograms
+2013-06-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Washington,361394,12280,Weight in kilograms
+2013-12-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Washington,300403,4514,Weight in kilograms
+2011-05-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,632446,266766,Weight in kilograms
+2011-07-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,574202,363995,Weight in kilograms
+2012-02-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,802882,281859,Weight in kilograms
+2013-07-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,82034,14491,Weight in kilograms
+2011-01-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,17912,2396,Weight in kilograms
+2012-05-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,185421,44350,Weight in kilograms
+2012-07-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,41816,8181,Weight in kilograms
+2012-08-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,66117,14166,Weight in kilograms
+2013-11-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,28214,4947,Weight in kilograms
+2013-12-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,67896,13484,Weight in kilograms
+2011-05-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Florida,961,272,Weight in kilograms
+2013-01-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Florida,573634,164769,Weight in kilograms
+2012-06-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Massachusetts,1958,591,Weight in kilograms
+2011-01-01,"0810.10 - Strawberries, fresh",New Brunswick,"Mexico",N/A,113441,21555,Weight in kilograms
+2011-02-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,72677,27105,Weight in kilograms
+2011-06-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,305965,182417,Weight in kilograms
+2011-08-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,18404,6271,Weight in kilograms
+2012-04-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,435963,214237,Weight in kilograms
+2013-01-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,249109,102224,Weight in kilograms
+2013-05-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,249450,129632,Weight in kilograms
+2013-11-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,6450,827,Weight in kilograms
+2011-01-01,"0810.10 - Strawberries, fresh",Quebec,"United States",Florida,3149935,712737,Weight in kilograms
+2012-02-01,"0810.10 - Strawberries, fresh",Quebec,"South Africa, Republic of",N/A,5950,811,Weight in kilograms
+2011-05-01,"0810.10 - Strawberries, fresh",Quebec,"Malaysia",N/A,331,45,Weight in kilograms
+2012-03-01,"0810.10 - Strawberries, fresh",Quebec,"Colombia",N/A,24820,5483,Weight in kilograms
+2013-03-01,"0810.10 - Strawberries, fresh",Quebec,"Mexico",N/A,74175,53809,Weight in kilograms
+2011-01-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,6563,285,Weight in kilograms
+2011-05-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,4899,432,Weight in kilograms
+2012-08-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,5942,982,Weight in kilograms
+2013-09-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,3296,201,Weight in kilograms
+2012-10-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Arizona,977,195,Weight in kilograms
+2013-09-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,12412391,3213422,Weight in kilograms
+2011-02-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,11975532,4045197,Weight in kilograms
+2012-04-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,144827,70819,Weight in kilograms
+2012-05-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,173550,112615,Weight in kilograms
+2013-03-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,10069194,3683740,Weight in kilograms
+2013-06-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,388156,136387,Weight in kilograms
+2013-07-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,299854,138912,Weight in kilograms
+2011-03-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Hawaii,436,254,Weight in kilograms
+2011-11-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Hawaii,1673,490,Weight in kilograms
+2013-05-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Hawaii,1737,980,Weight in kilograms
+2011-07-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Idaho,918,380,Weight in kilograms
+2012-08-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Maine,641,490,Weight in kilograms
+2011-01-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,19141,4899,Weight in kilograms
+2012-04-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,25079,10157,Weight in kilograms
+2013-01-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,20604,13323,Weight in kilograms
+2013-05-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,49155,26355,Weight in kilograms
+2013-09-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,27691,12108,Weight in kilograms
+2013-06-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Montana,4490,1470,Weight in kilograms
+2012-08-01,"0810.10 - Strawberries, fresh",Ontario,"United States",New Jersey,1,0,Weight in kilograms
+2013-11-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Ohio,397,91,Weight in kilograms
+2013-01-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Texas,3831,924,Weight in kilograms
+2011-10-01,"0810.10 - Strawberries, fresh",Ontario,"Chile",N/A,643,181,Weight in kilograms
+2011-06-01,"0810.10 - Strawberries, fresh",Ontario,"Colombia",N/A,3781,2351,Weight in kilograms
+2013-07-01,"0810.10 - Strawberries, fresh",Ontario,"Colombia",N/A,2331,1960,Weight in kilograms
+2011-08-01,"0810.10 - Strawberries, fresh",Ontario,"Peru",N/A,2241,835,Weight in kilograms
+2011-11-01,"0810.10 - Strawberries, fresh",Ontario,"Peru",N/A,1794,444,Weight in kilograms
+2013-11-01,"0810.10 - Strawberries, fresh",Ontario,"Peru",N/A,394,96,Weight in kilograms
+2011-01-01,"0810.10 - Strawberries, fresh",Ontario,"Costa Rica",N/A,1224,255,Weight in kilograms
+2011-11-01,"0810.10 - Strawberries, fresh",Ontario,"Costa Rica",N/A,252,111,Weight in kilograms
+2012-03-01,"0810.10 - Strawberries, fresh",Ontario,"Dominican Republic",N/A,2271,1657,Weight in kilograms
+2013-10-01,"0810.10 - Strawberries, fresh",Ontario,"Dominican Republic",N/A,2709,700,Weight in kilograms
+2012-09-01,"0810.10 - Strawberries, fresh",Ontario,"Guatemala",N/A,3399,310,Weight in kilograms
+2013-01-01,"0810.10 - Strawberries, fresh",Ontario,"Guatemala",N/A,1488,800,Weight in kilograms
+2011-06-01,"0810.10 - Strawberries, fresh",Ontario,"Honduras",N/A,5335,2351,Weight in kilograms
+2013-03-01,"0810.10 - Strawberries, fresh",Ontario,"Honduras",N/A,1779,784,Weight in kilograms
+2011-03-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,658374,249385,Weight in kilograms
+2012-02-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,1872305,702597,Weight in kilograms
+2012-09-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,37075,38034,Weight in kilograms
+2012-10-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,354242,188212,Weight in kilograms
+2013-08-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,31741,6076,Weight in kilograms
+2013-11-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,2529330,545015,Weight in kilograms
+2013-12-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",Arizona,6055,784,Weight in kilograms
+2011-08-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,676009,304194,Weight in kilograms
+2011-11-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,349858,113858,Weight in kilograms
+2012-09-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,702158,261735,Weight in kilograms
+2013-06-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,555311,257854,Weight in kilograms
+2013-08-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,519848,204941,Weight in kilograms
+2012-01-01,"0810.10 - Strawberries, fresh",Manitoba,"Mexico",N/A,531032,200913,Weight in kilograms
+2012-12-01,"0810.10 - Strawberries, fresh",Manitoba,"Mexico",N/A,547598,123578,Weight in kilograms
+2011-03-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,385201,182258,Weight in kilograms
+2011-05-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,554001,311806,Weight in kilograms
+2011-11-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,52205,16039,Weight in kilograms
+2012-04-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,708282,309502,Weight in kilograms
+2013-11-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,439037,118500,Weight in kilograms
+2013-02-01,"0810.10 - Strawberries, fresh",Saskatchewan,"Mexico",N/A,616224,206401,Weight in kilograms
+2011-01-01,"0810.10 - Strawberries, fresh",Saskatchewan,"Mexico",N/A,672634,170531,Weight in kilograms
+2012-01-01,"0810.10 - Strawberries, fresh",Saskatchewan,"Mexico",N/A,494178,202408,Weight in kilograms
+2011-05-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,6186144,3033924,Weight in kilograms
+2013-05-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,6547219,2893482,Weight in kilograms
+2012-06-01,"0810.10 - Strawberries, fresh",Alberta,"United States",Florida,39342,16838,Weight in kilograms
+2012-06-01,"0810.10 - Strawberries, fresh",Alberta,"United States",Ohio,107,44,Weight in kilograms
+2012-06-01,"0810.10 - Strawberries, fresh",Alberta,"Mexico",N/A,566,441,Weight in kilograms
+2012-07-01,"0810.10 - Strawberries, fresh",Alberta,"Mexico",N/A,1765,882,Weight in kilograms
+2013-01-01,"0810.10 - Strawberries, fresh",Alberta,"Mexico",N/A,1765037,617230,Weight in kilograms
+2013-02-01,"0810.10 - Strawberries, fresh",Alberta,"Mexico",N/A,2236210,745723,Weight in kilograms
+2011-02-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,2959821,805819,Weight in kilograms
+2011-07-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,4055907,2011280,Weight in kilograms
+2011-09-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,3110262,1214366,Weight in kilograms
+2012-05-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,6764959,2904093,Weight in kilograms
+2013-08-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,3775112,1196908,Weight in kilograms
+2013-11-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,2647055,577589,Weight in kilograms
+2011-02-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Florida,1419,399,Weight in kilograms
+2011-08-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Oregon,13016,3249,Weight in kilograms
+2011-09-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Oregon,2991,690,Weight in kilograms
+2012-07-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Washington,254933,8240,Weight in kilograms
+2012-12-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Washington,300826,4699,Weight in kilograms
+2013-11-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Washington,376219,7158,Weight in kilograms
+2011-12-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,418658,62648,Weight in kilograms
+2012-01-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,605003,224471,Weight in kilograms
+2013-01-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,856482,232608,Weight in kilograms
+2012-03-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Arizona,2944,662,Weight in kilograms
+2011-12-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,15177,1999,Weight in kilograms
+2011-01-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Florida,779660,175620,Weight in kilograms
+2011-03-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Florida,884721,429224,Weight in kilograms
+2013-02-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Florida,1056135,423814,Weight in kilograms
+2011-09-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Massachusetts,2507,508,Weight in kilograms
+2011-10-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Massachusetts,653,167,Weight in kilograms
+2012-05-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Massachusetts,1830,537,Weight in kilograms
+2012-12-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Massachusetts,179,36,Weight in kilograms
+2013-01-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Massachusetts,5529,2725,Weight in kilograms
+2011-04-01,"0810.10 - Strawberries, fresh",New Brunswick,"Mexico",N/A,84980,27994,Weight in kilograms
+2011-11-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,81997,30653,Weight in kilograms
+2012-02-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,266613,108737,Weight in kilograms
+2011-12-01,"0810.10 - Strawberries, fresh",Quebec,"United States",Florida,2403389,738719,Weight in kilograms
+2012-04-01,"0810.10 - Strawberries, fresh",Quebec,"Kenya",N/A,333,46,Weight in kilograms
+2011-11-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,3863,229,Weight in kilograms
+2011-12-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,8006,600,Weight in kilograms
+2012-02-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,647,54,Weight in kilograms
+2013-03-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,15534,771,Weight in kilograms
+2013-03-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Arizona,1051,200,Weight in kilograms
+2011-05-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,20604261,9101868,Weight in kilograms
+2011-09-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,13928385,5090948,Weight in kilograms
+2012-01-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,1751875,527341,Weight in kilograms
+2012-03-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,10356171,3740252,Weight in kilograms
+2012-06-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,15161420,6255694,Weight in kilograms
+2012-10-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,13615513,4869198,Weight in kilograms
+2012-11-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,8246129,2034176,Weight in kilograms
+2013-07-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,16401258,6283314,Weight in kilograms
+2012-06-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,90090,37107,Weight in kilograms
+2012-09-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,41699,10189,Weight in kilograms
+2012-12-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,6640103,1383682,Weight in kilograms
+2013-08-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,77874,27863,Weight in kilograms
+2012-02-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Georgia,2475,162,Weight in kilograms
+2012-07-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Georgia,14183,7869,Weight in kilograms
+2012-03-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Hawaii,2757,1379,Weight in kilograms
+2011-03-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,28986,19977,Weight in kilograms
+2011-08-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,19718,9719,Weight in kilograms
+2012-08-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,24975,15831,Weight in kilograms
+2012-11-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,6795,1374,Weight in kilograms
+2013-03-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,23472,15885,Weight in kilograms
+2013-06-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,49197,18178,Weight in kilograms
+2011-01-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Texas,128204,33259,Weight in kilograms
+2013-02-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Texas,861,317,Weight in kilograms
+2013-07-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Texas,2350,784,Weight in kilograms
+2013-11-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Texas,16361,3102,Weight in kilograms
+2013-12-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Texas,18453,3813,Weight in kilograms
+2012-08-01,"0810.10 - Strawberries, fresh",Ontario,"Brazil",N/A,1043,216,Weight in kilograms
+2011-03-01,"0810.10 - Strawberries, fresh",Ontario,"Chile",N/A,2895,1194,Weight in kilograms
+2012-08-01,"0810.10 - Strawberries, fresh",Ontario,"Chile",N/A,1633,216,Weight in kilograms
+2013-02-01,"0810.10 - Strawberries, fresh",Ontario,"Chile",N/A,1110,400,Weight in kilograms
+2013-11-01,"0810.10 - Strawberries, fresh",Ontario,"Chile",N/A,1470,132,Weight in kilograms
+2012-02-01,"0810.10 - Strawberries, fresh",Ontario,"Colombia",N/A,12430,1819,Weight in kilograms
+2013-08-01,"0810.10 - Strawberries, fresh",Ontario,"Colombia",N/A,2343,1025,Weight in kilograms
+2013-09-01,"0810.10 - Strawberries, fresh",Ontario,"Costa Rica",N/A,592,348,Weight in kilograms
+2013-03-01,"0810.10 - Strawberries, fresh",Ontario,"Dominican Republic",N/A,1346,388,Weight in kilograms
+2013-12-01,"0810.10 - Strawberries, fresh",Ontario,"Guatemala",N/A,382,90,Weight in kilograms
+2012-01-01,"0810.10 - Strawberries, fresh",Ontario,"Honduras",N/A,899,635,Weight in kilograms
+2011-05-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,185622,85363,Weight in kilograms
+2011-07-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,4584,1502,Weight in kilograms
+2012-12-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,4854996,909841,Weight in kilograms
+2013-01-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,4223991,1409797,Weight in kilograms
+2013-04-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,3092651,1344797,Weight in kilograms
+2011-04-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,543425,290170,Weight in kilograms
+2012-02-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,380922,141878,Weight in kilograms
+2012-05-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,856208,390599,Weight in kilograms
+2012-07-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,596343,292667,Weight in kilograms
+2013-10-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,518653,169022,Weight in kilograms
+2012-02-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",Florida,27877,10655,Weight in kilograms
+2011-02-01,"0810.10 - Strawberries, fresh",Manitoba,"Mexico",N/A,560151,175127,Weight in kilograms
+2012-06-01,"0810.10 - Strawberries, fresh",Manitoba,"Mexico",N/A,11801,3572,Weight in kilograms
+2013-02-01,"0810.10 - Strawberries, fresh",Manitoba,"Mexico",N/A,663084,222217,Weight in kilograms
+2013-05-01,"0810.10 - Strawberries, fresh",Manitoba,"Mexico",N/A,27536,9732,Weight in kilograms
+2013-10-01,"0810.10 - Strawberries, fresh",Manitoba,"Mexico",N/A,1739,469,Weight in kilograms
+2013-12-01,"0810.10 - Strawberries, fresh",Saskatchewan,"Mexico",N/A,379561,72456,Weight in kilograms
+2011-02-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,99937,29634,Weight in kilograms
+2011-06-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,555415,320264,Weight in kilograms
+2011-09-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,239566,101236,Weight in kilograms
+2012-03-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,403324,152534,Weight in kilograms
+2012-07-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,558781,320438,Weight in kilograms
+2012-03-01,"0810.10 - Strawberries, fresh",Saskatchewan,"Mexico",N/A,141538,59178,Weight in kilograms
+2012-04-01,"0810.10 - Strawberries, fresh",Saskatchewan,"Mexico",N/A,23786,12779,Weight in kilograms
+2013-04-01,"0810.10 - Strawberries, fresh",Saskatchewan,"Mexico",N/A,42985,19367,Weight in kilograms
+2013-12-01,"0810.10 - Strawberries, fresh",Alberta,"Mexico",N/A,1410344,250834,Weight in kilograms
+2011-01-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,988251,208918,Weight in kilograms
+2012-03-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,6073949,2280761,Weight in kilograms
+2012-10-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,3783825,1345092,Weight in kilograms
+2012-12-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,1139065,197393,Weight in kilograms
+2013-09-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,4879100,1355317,Weight in kilograms
+2012-12-01,"0810.10 - Strawberries, fresh",Alberta,"United States",Texas,69580,13997,Weight in kilograms
+2013-02-01,"0810.10 - Strawberries, fresh",Alberta,"United States",Washington,97200,2333,Weight in kilograms
+2011-02-01,"0810.10 - Strawberries, fresh",Alberta,"Mexico",N/A,1277080,378114,Weight in kilograms
+2011-05-01,"0810.10 - Strawberries, fresh",Alberta,"Mexico",N/A,34390,14903,Weight in kilograms
+2012-09-01,"0810.10 - Strawberries, fresh",Alberta,"Mexico",N/A,400,138,Weight in kilograms
+2013-12-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,567250,102411,Weight in kilograms
+2011-04-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,5605195,2331616,Weight in kilograms
+2013-03-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,6192008,1799381,Weight in kilograms
+2013-06-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,5422828,1939172,Weight in kilograms
+2011-12-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Florida,1745,232,Weight in kilograms
+2013-08-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Oregon,6697,1667,Weight in kilograms
+2011-06-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Washington,3649,1355,Weight in kilograms
+2012-02-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Washington,308606,16213,Weight in kilograms
+2012-10-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Washington,222669,7382,Weight in kilograms
+2013-04-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Washington,281532,11664,Weight in kilograms
+2013-09-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Washington,230368,6114,Weight in kilograms
+2012-12-01,"0810.10 - Strawberries, fresh",British Columbia,"New Zealand",N/A,116752,13254,Weight in kilograms
+2011-09-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,400910,88061,Weight in kilograms
+2011-10-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,292068,63448,Weight in kilograms
+2013-08-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,76822,13255,Weight in kilograms
+2013-09-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,97759,14674,Weight in kilograms
+2011-06-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,63747,14565,Weight in kilograms
+2011-11-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,49592,7084,Weight in kilograms
+2012-02-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,5924,1250,Weight in kilograms
+2013-01-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,9429,2896,Weight in kilograms
+2013-04-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,139369,34476,Weight in kilograms
+2011-02-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Florida,831609,259795,Weight in kilograms
+2013-03-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Florida,638459,262281,Weight in kilograms
+2013-04-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Massachusetts,2630,1176,Weight in kilograms
+2011-03-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,169442,80104,Weight in kilograms
+2011-05-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,757384,407371,Weight in kilograms
+2012-10-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,56908,28416,Weight in kilograms
+2013-06-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,26667,15598,Weight in kilograms
+2011-02-01,"0810.10 - Strawberries, fresh",Quebec,"United States",Florida,4670186,1567663,Weight in kilograms
+2011-04-01,"0810.10 - Strawberries, fresh",Quebec,"United States",Florida,89947,40436,Weight in kilograms
+2013-01-01,"0810.10 - Strawberries, fresh",Quebec,"United States",Florida,4642923,1805727,Weight in kilograms
+2012-03-01,"0810.10 - Strawberries, fresh",Quebec,"Israel",N/A,102,18,Weight in kilograms
+2012-03-01,"0810.10 - Strawberries, fresh",Quebec,"Brazil",N/A,16267,3946,Weight in kilograms
+2012-02-01,"0810.10 - Strawberries, fresh",Quebec,"Ecuador",N/A,725,285,Weight in kilograms
+2012-03-01,"0810.10 - Strawberries, fresh",Quebec,"Peru",N/A,1176,114,Weight in kilograms
+2011-04-01,"0810.10 - Strawberries, fresh",Quebec,"Mexico",N/A,9829,2900,Weight in kilograms
+2011-12-01,"0810.10 - Strawberries, fresh",Quebec,"Mexico",N/A,16242,3352,Weight in kilograms
+2012-01-01,"0810.10 - Strawberries, fresh",Quebec,"Mexico",N/A,52626,22708,Weight in kilograms
+2013-05-01,"0810.10 - Strawberries, fresh",Quebec,"Mexico",N/A,1797,393,Weight in kilograms
+2013-06-01,"0810.10 - Strawberries, fresh",Quebec,"Mexico",N/A,1,0,Weight in kilograms
+2011-06-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,3165,270,Weight in kilograms
+2012-07-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,7896,786,Weight in kilograms
+2013-06-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,7465,572,Weight in kilograms
+2011-07-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Alabama,3261,1176,Weight in kilograms
+2011-04-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Arizona,5590,608,Weight in kilograms
+2011-11-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Arizona,685,108,Weight in kilograms
+2011-02-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,3775531,1194028,Weight in kilograms
+2011-06-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,17192263,9652533,Weight in kilograms
+2011-12-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,3219138,752779,Weight in kilograms
+2012-05-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,24713572,10177752,Weight in kilograms
+2012-09-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,12945567,4966823,Weight in kilograms
+2013-04-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,21907431,10143724,Weight in kilograms
+2013-10-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,13552797,3938674,Weight in kilograms
+2011-01-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,7873915,1809673,Weight in kilograms
+2011-03-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,9809085,4835298,Weight in kilograms
+2011-07-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,4166,2036,Weight in kilograms
+2013-02-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,11055923,4184688,Weight in kilograms
+2013-04-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,541367,235916,Weight in kilograms
+2013-11-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,319317,57484,Weight in kilograms
+2011-05-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Hawaii,2148,708,Weight in kilograms
+2011-10-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Hawaii,2899,898,Weight in kilograms
+2012-10-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Maryland,11159,3919,Weight in kilograms
+2011-04-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,26314,11948,Weight in kilograms
+2011-09-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,24629,12260,Weight in kilograms
+2012-02-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,29667,14872,Weight in kilograms
+2012-07-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,20135,12311,Weight in kilograms
+2013-04-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,22280,26737,Weight in kilograms
+2011-10-01,"0810.10 - Strawberries, fresh",Ontario,"United States",New Jersey,2028,600,Weight in kilograms
+2013-01-01,"0810.10 - Strawberries, fresh",Ontario,"United States",New Jersey,531,163,Weight in kilograms
+2011-05-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Ohio,7301,1675,Weight in kilograms
+2013-07-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Pennsylvania,453,171,Weight in kilograms
+2011-02-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Texas,4491,324,Weight in kilograms
+2011-09-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Texas,7053,1568,Weight in kilograms
+2013-03-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Texas,57141,12377,Weight in kilograms
+2013-04-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Texas,36802,13936,Weight in kilograms
+2013-06-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Texas,16804,6228,Weight in kilograms
+2013-10-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Texas,38910,7795,Weight in kilograms
+2011-06-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Washington,2925,1268,Weight in kilograms
+2011-08-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Washington,1696,392,Weight in kilograms
+2013-11-01,"0810.10 - Strawberries, fresh",Ontario,"Switzerland",N/A,265,65,Weight in kilograms
+2011-01-01,"0810.10 - Strawberries, fresh",Ontario,"China",N/A,787,155,Weight in kilograms
+2013-12-01,"0810.10 - Strawberries, fresh",Ontario,"Argentina",N/A,2410,220,Weight in kilograms
+2011-08-01,"0810.10 - Strawberries, fresh",Ontario,"Chile",N/A,6681,2726,Weight in kilograms
+2011-12-01,"0810.10 - Strawberries, fresh",Ontario,"Chile",N/A,1102,490,Weight in kilograms
+2012-04-01,"0810.10 - Strawberries, fresh",Ontario,"Chile",N/A,18657,4951,Weight in kilograms
+2013-05-01,"0810.10 - Strawberries, fresh",Ontario,"Chile",N/A,2827,867,Weight in kilograms
+2011-09-01,"0810.10 - Strawberries, fresh",Ontario,"Peru",N/A,2118,1684,Weight in kilograms
+2012-08-01,"0810.10 - Strawberries, fresh",Ontario,"Belize",N/A,4451,756,Weight in kilograms
+2011-04-01,"0810.10 - Strawberries, fresh",Ontario,"Costa Rica",N/A,3731,893,Weight in kilograms
+2012-05-01,"0810.10 - Strawberries, fresh",Ontario,"Costa Rica",N/A,764,450,Weight in kilograms
+2012-01-01,"0810.10 - Strawberries, fresh",Ontario,"Dominican Republic",N/A,976,799,Weight in kilograms
+2011-05-01,"0810.10 - Strawberries, fresh",Ontario,"Guatemala",N/A,2506,216,Weight in kilograms
+2011-09-01,"0810.10 - Strawberries, fresh",Ontario,"Guatemala",N/A,5183,2475,Weight in kilograms
+2011-02-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,2278332,762600,Weight in kilograms
+2012-07-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,76453,58815,Weight in kilograms
+2012-08-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,66969,56428,Weight in kilograms
+2013-06-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,67388,13542,Weight in kilograms
+2013-09-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,27623,3110,Weight in kilograms
+2011-01-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",Arizona,2303,315,Weight in kilograms
+2012-01-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,304171,99401,Weight in kilograms
+2012-03-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,629356,250130,Weight in kilograms
+2012-12-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,127586,29904,Weight in kilograms
+2013-03-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,385298,132973,Weight in kilograms
+2012-01-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",Florida,8841,3688,Weight in kilograms
+2013-02-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",Florida,43914,11825,Weight in kilograms
+2011-04-01,"0810.10 - Strawberries, fresh",Manitoba,"Mexico",N/A,84564,36434,Weight in kilograms
+2012-03-01,"0810.10 - Strawberries, fresh",Manitoba,"Mexico",N/A,332760,134204,Weight in kilograms
+2012-11-01,"0810.10 - Strawberries, fresh",Manitoba,"Mexico",N/A,3671,1288,Weight in kilograms
+2013-04-01,"0810.10 - Strawberries, fresh",Manitoba,"Mexico",N/A,87942,37982,Weight in kilograms
+2011-08-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,255123,118318,Weight in kilograms
+2011-12-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,52203,10966,Weight in kilograms
+2012-06-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,652253,369154,Weight in kilograms
+2012-09-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,401510,186731,Weight in kilograms
+2013-01-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,84206,24975,Weight in kilograms
+2013-12-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,164648,28527,Weight in kilograms
+2011-02-01,"0810.10 - Strawberries, fresh",Saskatchewan,"Mexico",N/A,297070,85246,Weight in kilograms
+2011-04-01,"0810.10 - Strawberries, fresh",Saskatchewan,"Mexico",N/A,45929,19941,Weight in kilograms
+2011-08-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,3968976,1833930,Weight in kilograms
+2012-09-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,3727901,1512822,Weight in kilograms
+2013-01-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,1437647,468833,Weight in kilograms
+2013-08-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,4048885,1450540,Weight in kilograms
+2011-03-01,"0810.10 - Strawberries, fresh",Alberta,"United States",Florida,21833,10189,Weight in kilograms
+2011-08-01,"0810.10 - Strawberries, fresh",Alberta,"Mexico",N/A,3584,1104,Weight in kilograms
+2012-04-01,"0810.10 - Strawberries, fresh",Alberta,"Mexico",N/A,448398,178426,Weight in kilograms
+2011-10-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,1974017,695018,Weight in kilograms
+2012-12-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,1293604,213226,Weight in kilograms
+2013-02-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,2917176,828869,Weight in kilograms
+2013-04-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,5263476,2464866,Weight in kilograms
+2013-07-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,5022016,1891769,Weight in kilograms
+2013-09-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,3986865,1077070,Weight in kilograms
+2011-06-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Oregon,19396,5073,Weight in kilograms
+2013-04-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Texas,1,0,Weight in kilograms
+2013-01-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Washington,316689,9258,Weight in kilograms
+2013-10-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Washington,343486,8916,Weight in kilograms
+2011-04-01,"0810.10 - Strawberries, fresh",British Columbia,"Argentina",N/A,2467,501,Weight in kilograms
+2011-03-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,1100058,366382,Weight in kilograms
+2012-06-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,849319,630909,Weight in kilograms
+2013-05-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,549677,294287,Weight in kilograms
+2012-08-01,"0810.10 - Strawberries, fresh",New Brunswick,"Canada",N/A,652,320,Weight in kilograms
+2011-03-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,37979,7365,Weight in kilograms
+2012-10-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,125875,24536,Weight in kilograms
+2013-09-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,9964,1866,Weight in kilograms
+2012-07-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Massachusetts,4329,1241,Weight in kilograms
+2012-08-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Massachusetts,1356,377,Weight in kilograms
+2013-03-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Massachusetts,2810,954,Weight in kilograms
+2013-11-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Massachusetts,604,87,Weight in kilograms
+2011-10-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,176830,76791,Weight in kilograms
+2012-05-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,254996,130127,Weight in kilograms
+2012-11-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,45632,15173,Weight in kilograms
+2012-12-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,236448,45576,Weight in kilograms
+2011-03-01,"0810.10 - Strawberries, fresh",Quebec,"United States",Florida,4460920,2140963,Weight in kilograms
+2013-02-01,"0810.10 - Strawberries, fresh",Quebec,"United States",Florida,4719949,1986749,Weight in kilograms
+2012-05-01,"0810.10 - Strawberries, fresh",Quebec,"United States",North Carolina,2072,175,Weight in kilograms
+2012-03-01,"0810.10 - Strawberries, fresh",Quebec,"Kenya",N/A,589,88,Weight in kilograms
+2011-05-01,"0810.10 - Strawberries, fresh",Quebec,"Thailand",N/A,415,40,Weight in kilograms
+2011-01-01,"0810.10 - Strawberries, fresh",Quebec,"Mexico",N/A,61868,12284,Weight in kilograms
+2012-04-01,"0810.10 - Strawberries, fresh",Quebec,"Mexico",N/A,54516,27994,Weight in kilograms
+2012-03-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,7245,599,Weight in kilograms
+2012-04-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,38123,9058,Weight in kilograms
+2012-10-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,10848,893,Weight in kilograms
+2013-02-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,16078,1036,Weight in kilograms
+2013-05-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,13955,1430,Weight in kilograms
+2013-08-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,12374,1616,Weight in kilograms
+2013-11-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,22359,847,Weight in kilograms
+2012-03-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Arizona,55763,30881,Weight in kilograms
+2012-07-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Arizona,43,8,Weight in kilograms
+2011-03-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,2885145,1113467,Weight in kilograms
+2012-04-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,23257970,8997192,Weight in kilograms
+2013-06-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,17569399,6968926,Weight in kilograms
+2011-04-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,2321036,537579,Weight in kilograms
+2012-11-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,116176,17670,Weight in kilograms
+2013-01-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,10750551,3998259,Weight in kilograms
+2012-04-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Hawaii,2255,1107,Weight in kilograms
+2013-12-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Iowa,469,72,Weight in kilograms
+2011-11-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,19091,6626,Weight in kilograms
+2012-05-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,33293,18814,Weight in kilograms
+2012-12-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,15937,3232,Weight in kilograms
+2012-02-01,"0810.10 - Strawberries, fresh",Ontario,"United States",New York,1256,305,Weight in kilograms
+2013-06-01,"0810.10 - Strawberries, fresh",Ontario,"United States",New York,70393,24717,Weight in kilograms
+2013-03-01,"0810.10 - Strawberries, fresh",Ontario,"United States",North Carolina,21466,19054,Weight in kilograms
+2013-11-01,"0810.10 - Strawberries, fresh",Ontario,"United States",South Carolina,1579,108,Weight in kilograms
+2011-03-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Texas,188,109,Weight in kilograms
+2011-04-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Texas,3161,1089,Weight in kilograms
+2013-05-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Texas,1301,363,Weight in kilograms
+2013-09-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Texas,15880,1025,Weight in kilograms
+2012-08-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Washington,1370,115,Weight in kilograms
+2013-04-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Washington,554,598,Weight in kilograms
+2013-11-01,"0810.10 - Strawberries, fresh",Ontario,"Argentina",N/A,851,141,Weight in kilograms
+2013-11-01,"0810.10 - Strawberries, fresh",Ontario,"Colombia",N/A,4050,894,Weight in kilograms
+2012-09-01,"0810.10 - Strawberries, fresh",Ontario,"Peru",N/A,3620,1573,Weight in kilograms
+2013-06-01,"0810.10 - Strawberries, fresh",Ontario,"Peru",N/A,870,54,Weight in kilograms
+2013-10-01,"0810.10 - Strawberries, fresh",Ontario,"Peru",N/A,1333,784,Weight in kilograms
+2013-12-01,"0810.10 - Strawberries, fresh",Ontario,"Peru",N/A,3823,871,Weight in kilograms
+2012-02-01,"0810.10 - Strawberries, fresh",Ontario,"Jamaica",N/A,1450,610,Weight in kilograms
+2012-09-01,"0810.10 - Strawberries, fresh",Ontario,"Costa Rica",N/A,584,336,Weight in kilograms
+2013-05-01,"0810.10 - Strawberries, fresh",Ontario,"Costa Rica",N/A,874,254,Weight in kilograms
+2013-08-01,"0810.10 - Strawberries, fresh",Ontario,"Costa Rica",N/A,2115,735,Weight in kilograms
+2011-01-01,"0810.10 - Strawberries, fresh",Ontario,"Guatemala",N/A,15715,2900,Weight in kilograms
+2011-08-01,"0810.10 - Strawberries, fresh",Ontario,"Guatemala",N/A,1336,400,Weight in kilograms
+2012-02-01,"0810.10 - Strawberries, fresh",Ontario,"Guatemala",N/A,1786,433,Weight in kilograms
+2012-06-01,"0810.10 - Strawberries, fresh",Ontario,"Guatemala",N/A,1894,1165,Weight in kilograms
+2012-11-01,"0810.10 - Strawberries, fresh",Ontario,"Honduras",N/A,676,20,Weight in kilograms
+2011-06-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,1140,453,Weight in kilograms
+2012-01-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,4145729,1446869,Weight in kilograms
+2013-03-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,2733955,787382,Weight in kilograms
+2013-12-01,"0810.10 - Strawberries, fresh",Manitoba,"Mexico",N/A,618584,122269,Weight in kilograms
+2011-02-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,204086,76844,Weight in kilograms
+2012-10-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,725173,227369,Weight in kilograms
+2013-05-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,787367,375740,Weight in kilograms
+2013-11-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",Washington,9012,172,Weight in kilograms
+2011-12-01,"0810.10 - Strawberries, fresh",Manitoba,"Mexico",N/A,502350,133368,Weight in kilograms
+2011-04-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,434941,177126,Weight in kilograms
+2012-02-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,197430,67380,Weight in kilograms
+2013-05-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,864636,459066,Weight in kilograms
+2013-10-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,423032,124003,Weight in kilograms
+2012-02-01,"0810.10 - Strawberries, fresh",Saskatchewan,"Mexico",N/A,370157,148916,Weight in kilograms
+2012-12-01,"0810.10 - Strawberries, fresh",Saskatchewan,"Mexico",N/A,415480,88777,Weight in kilograms
+2011-02-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,3468851,1005613,Weight in kilograms
+2011-11-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,2332184,694951,Weight in kilograms
+2012-04-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,5851908,2551650,Weight in kilograms
+2012-07-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,4131366,2075643,Weight in kilograms
+2013-06-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,5175649,2265514,Weight in kilograms
+2013-11-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,3979875,905621,Weight in kilograms
+2012-07-01,"0810.10 - Strawberries, fresh",Alberta,"United States",Florida,10846,4758,Weight in kilograms
+2012-09-01,"0810.10 - Strawberries, fresh",Alberta,"United States",Florida,27761,11031,Weight in kilograms
+2011-01-01,"0810.10 - Strawberries, fresh",Alberta,"Mexico",N/A,1648436,470233,Weight in kilograms
+2011-07-01,"0810.10 - Strawberries, fresh",Alberta,"Mexico",N/A,10852,3572,Weight in kilograms
+2012-11-01,"0810.10 - Strawberries, fresh",Alberta,"Mexico",N/A,2605,724,Weight in kilograms
+2012-12-01,"0810.10 - Strawberries, fresh",Alberta,"Mexico",N/A,786065,165730,Weight in kilograms
+2013-05-01,"0810.10 - Strawberries, fresh",Alberta,"Mexico",N/A,73194,27506,Weight in kilograms
+2011-02-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Arizona,43269,10374,Weight in kilograms
+2011-03-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,4285629,1748646,Weight in kilograms
+2011-05-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,4791092,2271755,Weight in kilograms
+2011-08-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,3368816,1538798,Weight in kilograms
+2012-01-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,1976570,523923,Weight in kilograms
+2012-10-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,2775230,933348,Weight in kilograms
+2011-07-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Oregon,19346,5169,Weight in kilograms
+2012-05-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Washington,405720,68043,Weight in kilograms
+2012-08-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Washington,319550,11118,Weight in kilograms
+2012-11-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Washington,297799,6309,Weight in kilograms
+2011-02-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,997903,250267,Weight in kilograms
+2011-11-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,311703,58640,Weight in kilograms
+2012-04-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,760785,284649,Weight in kilograms
+2012-05-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,582337,347601,Weight in kilograms
+2012-07-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,103630,78197,Weight in kilograms
+2012-12-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Arizona,3500,324,Weight in kilograms
+2011-05-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,131919,35421,Weight in kilograms
+2012-12-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,18990,1807,Weight in kilograms
+2013-02-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,9082,1668,Weight in kilograms
+2013-07-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,23875,5193,Weight in kilograms
+2012-01-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Florida,587144,204858,Weight in kilograms
+2012-02-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Florida,965283,392122,Weight in kilograms
+2011-05-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Massachusetts,1375,276,Weight in kilograms
+2011-11-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Oregon,366,65,Weight in kilograms
+2011-12-01,"0810.10 - Strawberries, fresh",New Brunswick,"Mexico",N/A,7586,1260,Weight in kilograms
+2013-11-01,"0810.10 - Strawberries, fresh",New Brunswick,"Mexico",N/A,6622,1176,Weight in kilograms
+2011-07-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,43212,21247,Weight in kilograms
+2013-04-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,327592,178597,Weight in kilograms
+2012-11-01,"0810.10 - Strawberries, fresh",Quebec,"United States",Florida,8759,1263,Weight in kilograms
+2013-04-01,"0810.10 - Strawberries, fresh",Quebec,"United States",Florida,71808,29138,Weight in kilograms
+2013-11-01,"0810.10 - Strawberries, fresh",Quebec,"United States",Florida,150638,29654,Weight in kilograms
+2011-04-01,"0810.10 - Strawberries, fresh",Quebec,"United States",Massachusetts,5,1,Weight in kilograms
+2011-05-01,"0810.10 - Strawberries, fresh",Quebec,"United States",Pennsylvania,4599,1977,Weight in kilograms
+2012-02-01,"0810.10 - Strawberries, fresh",Quebec,"Mauritius",N/A,75,11,Weight in kilograms
+2012-02-01,"0810.10 - Strawberries, fresh",Quebec,"Brazil",N/A,34480,9749,Weight in kilograms
+2011-02-01,"0810.10 - Strawberries, fresh",Quebec,"Mexico",N/A,22756,10756,Weight in kilograms
+2011-10-01,"0810.10 - Strawberries, fresh",Quebec,"Mexico",N/A,15569,3735,Weight in kilograms
+2011-08-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,14143,4413,Weight in kilograms
+2012-01-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,2573,228,Weight in kilograms
+2012-05-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,24075,1754,Weight in kilograms
+2012-09-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,3922,809,Weight in kilograms
+2013-04-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,18483,1441,Weight in kilograms
+2011-12-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Arizona,257,36,Weight in kilograms
+2012-04-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Arizona,1716,643,Weight in kilograms
+2012-11-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Arizona,72,43,Weight in kilograms
+2011-08-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,10526339,4392900,Weight in kilograms
+2012-02-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,2949414,1017101,Weight in kilograms
+2012-07-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,15390242,7017558,Weight in kilograms
+2011-05-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,520853,156073,Weight in kilograms
+2011-06-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,75021,32775,Weight in kilograms
+2011-09-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,25909,9700,Weight in kilograms
+2012-02-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,9838471,4258405,Weight in kilograms
+2013-12-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,6046470,1230995,Weight in kilograms
+2012-11-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Georgia,1937,490,Weight in kilograms
+2013-07-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Georgia,1816,980,Weight in kilograms
+2012-01-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Hawaii,2318,1211,Weight in kilograms
+2012-05-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Hawaii,3113,1252,Weight in kilograms
+2013-12-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Illinois,843,127,Weight in kilograms
+2013-03-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Louisiana,785,218,Weight in kilograms
+2011-02-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,22923,10486,Weight in kilograms
+2011-06-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,38306,16062,Weight in kilograms
+2011-10-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,19968,8116,Weight in kilograms
+2012-01-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,17955,6760,Weight in kilograms
+2012-09-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,25128,13560,Weight in kilograms
+2012-10-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,29844,19654,Weight in kilograms
+2013-02-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,35399,15893,Weight in kilograms
+2013-12-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,11043,2268,Weight in kilograms
+2013-07-01,"0810.10 - Strawberries, fresh",Ontario,"United States",New York,37830,13608,Weight in kilograms
+2011-07-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Ohio,14843,4900,Weight in kilograms
+2011-05-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Texas,1755,754,Weight in kilograms
+2011-06-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Texas,3285,1470,Weight in kilograms
+2012-01-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Texas,52810,20102,Weight in kilograms
+2012-07-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Texas,2045,784,Weight in kilograms
+2011-06-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Virginia,2004,164,Weight in kilograms
+2011-04-01,"0810.10 - Strawberries, fresh",Ontario,"Chile",N/A,3652,1030,Weight in kilograms
+2012-07-01,"0810.10 - Strawberries, fresh",Ontario,"Chile",N/A,867,490,Weight in kilograms
+2013-12-01,"0810.10 - Strawberries, fresh",Ontario,"Chile",N/A,4361,204,Weight in kilograms
+2013-01-01,"0810.10 - Strawberries, fresh",Ontario,"Colombia",N/A,788,227,Weight in kilograms
+2013-04-01,"0810.10 - Strawberries, fresh",Ontario,"Colombia",N/A,1275,490,Weight in kilograms
+2012-10-01,"0810.10 - Strawberries, fresh",Ontario,"Peru",N/A,1687,141,Weight in kilograms
+2013-09-01,"0810.10 - Strawberries, fresh",Ontario,"Peru",N/A,2154,436,Weight in kilograms
+2012-03-01,"0810.10 - Strawberries, fresh",Ontario,"Jamaica",N/A,721,272,Weight in kilograms
+2012-11-01,"0810.10 - Strawberries, fresh",Ontario,"Costa Rica",N/A,678,20,Weight in kilograms
+2013-07-01,"0810.10 - Strawberries, fresh",Ontario,"Costa Rica",N/A,3054,647,Weight in kilograms
+2012-01-01,"0810.10 - Strawberries, fresh",Ontario,"Guatemala",N/A,1549,1217,Weight in kilograms
+2012-08-01,"0810.10 - Strawberries, fresh",Ontario,"Guatemala",N/A,2624,944,Weight in kilograms
+2011-01-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,6161892,1459560,Weight in kilograms
+2011-11-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,1872361,502699,Weight in kilograms
+2012-03-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,1588150,605097,Weight in kilograms
+2013-02-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,2627329,878774,Weight in kilograms
+2012-03-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",Arizona,1130,378,Weight in kilograms
+2011-05-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,401847,205515,Weight in kilograms
+2011-07-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,560885,310299,Weight in kilograms
+2012-04-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,783118,334753,Weight in kilograms
+2011-01-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",Florida,1809,361,Weight in kilograms
+2011-02-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",Florida,200,134,Weight in kilograms
+2013-01-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",Florida,64366,15765,Weight in kilograms
+2013-12-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",Florida,142051,31870,Weight in kilograms
+2013-07-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",Oregon,219,91,Weight in kilograms
+2013-08-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",Oregon,143,54,Weight in kilograms
+2012-10-01,"0810.10 - Strawberries, fresh",Manitoba,"Mexico",N/A,680,272,Weight in kilograms
+2013-06-01,"0810.10 - Strawberries, fresh",Manitoba,"Mexico",N/A,3985,1470,Weight in kilograms
+2012-11-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,287610,86543,Weight in kilograms
+2013-03-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,809865,271476,Weight in kilograms
+2013-04-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,726717,409621,Weight in kilograms
+2013-07-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,822797,399741,Weight in kilograms
+2013-01-01,"0810.10 - Strawberries, fresh",Saskatchewan,"Mexico",N/A,450526,150685,Weight in kilograms
+2013-03-01,"0810.10 - Strawberries, fresh",Saskatchewan,"Mexico",N/A,131376,37277,Weight in kilograms
+2013-06-01,"0810.10 - Strawberries, fresh",Saskatchewan,"Mexico",N/A,1921,523,Weight in kilograms
+2011-04-01,"0810.10 - Strawberries, fresh",Alberta,"United States",Arizona,256,22,Weight in kilograms
+2011-03-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,4658431,2062719,Weight in kilograms
+2011-10-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,3226183,1150631,Weight in kilograms
+2012-11-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,2981784,812965,Weight in kilograms
+2013-03-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,4934416,1561641,Weight in kilograms
+2013-10-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,3498174,989684,Weight in kilograms
+2013-12-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,2624454,470348,Weight in kilograms
+2011-03-01,"0810.10 - Strawberries, fresh",Alberta,"Mexico",N/A,682575,279563,Weight in kilograms
+2012-11-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,2193285,511720,Weight in kilograms
+2013-05-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,6846612,2589454,Weight in kilograms
+2011-06-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Florida,31133,13935,Weight in kilograms
+2011-07-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Washington,1167,348,Weight in kilograms
+2011-12-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Washington,52894,3746,Weight in kilograms
+2012-06-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Washington,228054,23014,Weight in kilograms
+2013-05-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Washington,435209,21896,Weight in kilograms
+2011-04-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Wisconsin,1,0,Weight in kilograms
+2011-01-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,897985,223032,Weight in kilograms
+2012-09-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,506,86,Weight in kilograms
+2012-11-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,12825,1709,Weight in kilograms
+2012-12-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,213249,46259,Weight in kilograms
+2013-02-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,1165810,359881,Weight in kilograms
+2013-03-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,371027,82765,Weight in kilograms
+2013-04-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,863790,366970,Weight in kilograms
+2013-10-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,133509,18137,Weight in kilograms
+2011-08-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,52823,10495,Weight in kilograms
+2012-01-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,7954,1161,Weight in kilograms
+2012-04-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,150507,28749,Weight in kilograms
+2012-09-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,56565,11625,Weight in kilograms
+2013-10-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",California,14845,3052,Weight in kilograms
+2012-04-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Florida,3132,702,Weight in kilograms
+2012-12-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Florida,522708,98913,Weight in kilograms
+2011-06-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Massachusetts,10144,2071,Weight in kilograms
+2011-11-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Massachusetts,1811,537,Weight in kilograms
+2012-09-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Massachusetts,822,203,Weight in kilograms
+2012-10-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Massachusetts,236,73,Weight in kilograms
+2011-06-01,"0810.10 - Strawberries, fresh",New Brunswick,"United States",Oregon,722,189,Weight in kilograms
+2011-11-01,"0810.10 - Strawberries, fresh",New Brunswick,"Mexico",N/A,28705,11641,Weight in kilograms
+2012-01-01,"0810.10 - Strawberries, fresh",New Brunswick,"Mexico",N/A,11949,4318,Weight in kilograms
+2011-01-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,116262,21021,Weight in kilograms
+2011-04-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,562863,258746,Weight in kilograms
+2012-01-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,282789,111972,Weight in kilograms
+2012-08-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,45098,28003,Weight in kilograms
+2013-02-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,201489,72239,Weight in kilograms
+2013-03-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,444555,159054,Weight in kilograms
+2013-07-01,"0810.10 - Strawberries, fresh",Quebec,"United States",California,22301,12779,Weight in kilograms
+2012-12-01,"0810.10 - Strawberries, fresh",Quebec,"United States",Florida,2094435,510499,Weight in kilograms
+2013-12-01,"0810.10 - Strawberries, fresh",Quebec,"United States",Florida,2795876,598383,Weight in kilograms
+2012-02-01,"0810.10 - Strawberries, fresh",Quebec,"Spain",N/A,1800,200,Weight in kilograms
+2011-12-01,"0810.10 - Strawberries, fresh",Quebec,"Colombia",N/A,12760,5879,Weight in kilograms
+2011-02-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,2785,480,Weight in kilograms
+2012-11-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,4529,294,Weight in kilograms
+2012-12-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,7160,270,Weight in kilograms
+2013-10-01,"0810.10 - Strawberries, fresh",Ontario,"Canada",N/A,10074,1204,Weight in kilograms
+2011-02-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Arizona,1491,162,Weight in kilograms
+2011-06-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Arizona,4846,497,Weight in kilograms
+2011-07-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Arizona,3274,420,Weight in kilograms
+2013-11-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Arizona,548,72,Weight in kilograms
+2011-01-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,2537774,533946,Weight in kilograms
+2011-10-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,11054100,3713391,Weight in kilograms
+2013-02-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,883526,238150,Weight in kilograms
+2013-03-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,9040120,2831441,Weight in kilograms
+2013-08-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,12523509,4175522,Weight in kilograms
+2013-12-01,"0810.10 - Strawberries, fresh",Ontario,"United States",California,4573273,813271,Weight in kilograms
+2012-01-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Florida,7685790,2859495,Weight in kilograms
+2011-07-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Hawaii,590,218,Weight in kilograms
+2011-12-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Hawaii,951,178,Weight in kilograms
+2013-06-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Hawaii,3319,1188,Weight in kilograms
+2011-05-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,50081,21219,Weight in kilograms
+2011-12-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,21985,8582,Weight in kilograms
+2012-03-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,25279,19174,Weight in kilograms
+2013-11-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Michigan,14736,3005,Weight in kilograms
+2011-12-01,"0810.10 - Strawberries, fresh",Ontario,"United States",New York,2564,644,Weight in kilograms
+2012-07-01,"0810.10 - Strawberries, fresh",Ontario,"United States",New York,31105,13681,Weight in kilograms
+2012-10-01,"0810.10 - Strawberries, fresh",Ontario,"United States",New York,86589,28235,Weight in kilograms
+2013-09-01,"0810.10 - Strawberries, fresh",Ontario,"United States",New York,23127,12737,Weight in kilograms
+2013-10-01,"0810.10 - Strawberries, fresh",Ontario,"United States",New York,20514,5261,Weight in kilograms
+2013-01-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Pennsylvania,487,149,Weight in kilograms
+2013-02-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Pennsylvania,538,173,Weight in kilograms
+2012-02-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Texas,4099,2180,Weight in kilograms
+2012-12-01,"0810.10 - Strawberries, fresh",Ontario,"United States",Texas,474,109,Weight in kilograms
+2012-01-01,"0810.10 - Strawberries, fresh",Ontario,"India",N/A,42,14,Weight in kilograms
+2011-11-01,"0810.10 - Strawberries, fresh",Ontario,"China",N/A,880,392,Weight in kilograms
+2012-07-01,"0810.10 - Strawberries, fresh",Ontario,"Argentina",N/A,697,145,Weight in kilograms
+2012-08-01,"0810.10 - Strawberries, fresh",Ontario,"Argentina",N/A,203,53,Weight in kilograms
+2013-05-01,"0810.10 - Strawberries, fresh",Ontario,"Argentina",N/A,204,36,Weight in kilograms
+2011-01-01,"0810.10 - Strawberries, fresh",Ontario,"Chile",N/A,31568,3927,Weight in kilograms
+2012-01-01,"0810.10 - Strawberries, fresh",Ontario,"Chile",N/A,3607,844,Weight in kilograms
+2012-02-01,"0810.10 - Strawberries, fresh",Ontario,"Chile",N/A,4301,1960,Weight in kilograms
+2013-08-01,"0810.10 - Strawberries, fresh",Ontario,"Chile",N/A,2089,726,Weight in kilograms
+2013-03-01,"0810.10 - Strawberries, fresh",Ontario,"Colombia",N/A,3240,1057,Weight in kilograms
+2011-01-01,"0810.10 - Strawberries, fresh",Ontario,"Peru",N/A,2160,392,Weight in kilograms
+2012-01-01,"0810.10 - Strawberries, fresh",Ontario,"Peru",N/A,1704,300,Weight in kilograms
+2012-08-01,"0810.10 - Strawberries, fresh",Ontario,"Peru",N/A,1824,262,Weight in kilograms
+2011-02-01,"0810.10 - Strawberries, fresh",Ontario,"Costa Rica",N/A,849,400,Weight in kilograms
+2013-12-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,4946086,897564,Weight in kilograms
+2012-04-01,"0810.10 - Strawberries, fresh",Ontario,"Guatemala",N/A,1839,510,Weight in kilograms
+2011-01-01,"0810.10 - Strawberries, fresh",Ontario,"Honduras",N/A,1326,261,Weight in kilograms
+2013-10-01,"0810.10 - Strawberries, fresh",Ontario,"Honduras",N/A,1015,392,Weight in kilograms
+2011-10-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,208584,63195,Weight in kilograms
+2011-12-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,2631660,633401,Weight in kilograms
+2013-07-01,"0810.10 - Strawberries, fresh",Ontario,"Mexico",N/A,60239,11590,Weight in kilograms
+2012-02-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",Arizona,3513,784,Weight in kilograms
+2012-12-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",Arizona,4664,882,Weight in kilograms
+2011-09-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,647666,260065,Weight in kilograms
+2011-10-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,587463,200821,Weight in kilograms
+2012-06-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,790844,387628,Weight in kilograms
+2012-11-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,474375,121585,Weight in kilograms
+2013-07-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,638704,289394,Weight in kilograms
+2013-09-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,664291,214400,Weight in kilograms
+2013-11-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",California,424086,106257,Weight in kilograms
+2012-12-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",Florida,106870,13621,Weight in kilograms
+2013-03-01,"0810.10 - Strawberries, fresh",Manitoba,"United States",Florida,12732,3864,Weight in kilograms
+2011-01-01,"0810.10 - Strawberries, fresh",Manitoba,"Mexico",N/A,1110622,308436,Weight in kilograms
+2012-02-01,"0810.10 - Strawberries, fresh",Manitoba,"Mexico",N/A,529327,217323,Weight in kilograms
+2012-05-01,"0810.10 - Strawberries, fresh",Manitoba,"Mexico",N/A,35153,12492,Weight in kilograms
+2013-01-01,"0810.10 - Strawberries, fresh",Manitoba,"Mexico",N/A,752272,254990,Weight in kilograms
+2012-08-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,677699,345254,Weight in kilograms
+2013-06-01,"0810.10 - Strawberries, fresh",Saskatchewan,"United States",California,606626,303239,Weight in kilograms
+2011-12-01,"0810.10 - Strawberries, fresh",Saskatchewan,"Mexico",N/A,420588,117169,Weight in kilograms
+2011-06-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,5887548,3134245,Weight in kilograms
+2011-12-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,1925956,418374,Weight in kilograms
+2012-02-01,"0810.10 - Strawberries, fresh",Alberta,"United States",California,3484431,1214272,Weight in kilograms
+2013-11-01,"0810.10 - Strawberries, fresh",Alberta,"Mexico",N/A,187772,46325,Weight in kilograms
+2012-02-01,"0810.10 - Strawberries, fresh",Alberta,"Mexico",N/A,1082799,416207,Weight in kilograms
+2012-05-01,"0810.10 - Strawberries, fresh",Alberta,"Mexico",N/A,34307,8791,Weight in kilograms
+2013-03-01,"0810.10 - Strawberries, fresh",Alberta,"Mexico",N/A,1411285,400033,Weight in kilograms
+2013-04-01,"0810.10 - Strawberries, fresh",Alberta,"Mexico",N/A,176755,64787,Weight in kilograms
+2011-03-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Arizona,26588,13228,Weight in kilograms
+2011-11-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,1358831,376998,Weight in kilograms
+2011-12-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,1813327,381514,Weight in kilograms
+2012-03-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,5128313,1773600,Weight in kilograms
+2012-06-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,5615361,2534202,Weight in kilograms
+2012-08-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",California,4071443,1614851,Weight in kilograms
+2012-03-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Washington,487784,91033,Weight in kilograms
+2013-02-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Washington,317370,10073,Weight in kilograms
+2013-08-01,"0810.10 - Strawberries, fresh",British Columbia,"United States",Washington,316127,9995,Weight in kilograms
+2011-06-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,838137,334597,Weight in kilograms
+2012-08-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,5357,959,Weight in kilograms
+2012-10-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,9420,2688,Weight in kilograms
+2013-11-01,"0810.10 - Strawberries, fresh",British Columbia,"Mexico",N/A,89393,11025,Weight in kilograms
+
+
+How to cite: Statistics Canada. Canadian International Merchandise Trade Web Application
+https://www150.statcan.gc.ca/n1/pub/71-607-x/71-607-x2021004-eng.htm
+Accessed date: 2025-07-11
